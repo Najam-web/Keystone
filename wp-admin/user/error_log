@@ -1,0 +1,4 @@
+[01-Dec-2022 21:49:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function __() in /home4/vellamzs/public_html/keystone.work/wp-admin/user/menu.php:10
+Stack trace:
+#0 {main}
+  thrown in /home4/vellamzs/public_html/keystone.work/wp-admin/user/menu.php on line 10

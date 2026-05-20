@@ -1,0 +1,14 @@
+*.zip
+*.wpress
+*.sql
+*.log
+
+node_modules/
+vendor/
+
+wp-content/uploads/
+wp-content/cache/
+wp-content/ai1wm-backups/
+wp-content/backups-dup-lite/
+
+ongoing-project/elevatewardha/wp-content/backups-dup-lite/

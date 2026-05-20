@@ -1,0 +1,92 @@
+<!-- start Simple Custom CSS and JS -->
+<style type="text/css">
+.qrcodeHeader, .qrcodeHeader img{ margin:0 0 0 auto }
+@font-face {
+font-family: "NarzissDrops";
+src: url("https://keystone.work/ongoing-project/elevatewardha/fonts/NarzissDrops.woff2") format("woff2"), url("fonts/HtmlCssJs.woff") format("woff");
+}
+
+h2{font-family: "NarzissDrops" !important; color:#131c43 !important; font-size:68px !important; font-weight: normal !important;  line-height: 68px !important;}
+
+.fieldForm   { width:100%; margin-bottom:10px } 
+.scheduleForm button {
+color: #fff !important;
+  background: #c4c4c4 !important;
+  padding: 10px 25px;
+  border: 0;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+
+.wpcf7 form .wpcf7-response-output{ padding:5px 0 !important}
+
+h3{font-family: "NarzissDrops" !important; color:#6f3369 !important;font-weight: normal !important;  line-height: normal !important; font-size:85px !important; }
+.ffiveHeading h2{font-family: "NarzissDrops" !important; color:#6e3467 !important; font-size:88px !important; font-weight: normal !important;  line-height: 98px !important;}
+
+.beat h2{font-family: "NarzissDrops" !important; color:#1a1d40 !important; font-size:48px !important; font-weight: normal !important;  line-height: 58px !important;}
+
+.strong-view.strong-view-id-1{font-family: "NarzissDrops" !important; color:#fff !important; font-size:48px !important; font-weight: normal !important;  line-height:58px !important;}
+
+.post-436 .testimonial-name , .post-436 p{ font-family: "Montserrat" }
+.post-436 .testimonial-name { font-weight:600 !important; text-align:left !important}
+
+.schHeading {color:#fff; font-weight:700; text-transform:uppercase}
+.note{ font-size:12px; color:#fff;}
+
+.reraAccreditation p{ padding:0 0 0 50px; font-family: "NarzissDrops" !important; font-size:38px !important; font-weight: normal !important;  line-height:48px !important; color:#592e59; margin:-7px 0 0 0 }
+input{font-family:"Montserrat" !important}
+h3 span{ font-family:"Montserrat", Sans-serif; font-size:20px !important; letter-spacing:2px}
+.subHeader h2{ color:#fff !important; font-size:54px !important; font-weight: normal !important;  line-height: 54px !important; }
+.smHeading h2{font-size:44px !important; font-weight: normal !important;  line-height: 54px !important; }
+.smHeadingg h2{font-size:54px !important; font-weight: normal !important;  line-height: 64px !important; }
+
+.scheduleForm input[type="submit"], .scheduleForm button { color:#fff !important; background:#c4c4c4 !important}
+
+.aboutKeystonBox{ max-width:1280px; margin-left:auto; margin-right:auto}
+
+.custTxt p{ font-family: "NarzissDrops" !important;  }
+
+.strong-view.wpmtst-default .wpmtst-testimonial-inner, .strong-view.wpmtst-default .wpmtst-testimonial { border:0 !important}
+
+.directingSlider{ max-width:1280px; margin-left:auto !important; margin-right:auto !important; background-position: calc(100% - 50px) bottom !important}
+
+.fContainer{ display:flex}
+.fContainerLeft{ width:50%; padding-right:50px }
+.fContainerRight{width:50%}
+.fContainerLeft img, .fContainerLeft img{ max-width:100%}
+
+.locmap{ margin-left:auto; margin-right:auto; max-width:1280px; position:realtive }
+
+input{ box-sizing: border-box !important}
+
+.sg-popup-builder-content input{ padding:5px 10px !important; border:1px solid #ccc !important; margin-bottom:7px }
+.sgpb-main-html-content-wrapper h3{ font-family: "Montserrat" !important; font-size:30px !important;margin:0; padding:0}
+.sgpb-main-html-content-wrapper{ padding:16px 16px 0 16px}
+.enqField input[type="submit"]{ background:#6D3469; width:100%}
+div.enqField:nth-child(5) p{ margin-bottom:0; padding-bottom:0}
+img.sgpb-popup-close-button-1{ top:0 !important; bottom:auto !important}
+
+.wpcf7 form .wpcf7-response-output{ border:0 !important }
+#wpcf7-f7-p41-o2 .wpcf7-response-output{ color:#ffffff !important}
+
+
+@media screen and (max-width: 760px) {
+.sbiLoans{ width:80%}
+.sbiLoans { display:flex;flex-direction: column-reverse;}	
+.sbiLoans p.elementor-image-box-title{ padding:0 0 10px 0; margin:0 }
+	
+.headerLeft  { max-width:200px }
+.headerRight{ max-width:50px; margin-left:auto }
+	
+h2{font-family: "NarzissDrops" !important; color:#131c43 !important; font-size:34px !important; font-weight: normal !important;  line-height: 34px !important;}	
+
+	.ffiveHeading h2, .subHeader h2{ font-size:34px !important;   line-height: normal !important;}
+	
+	.strong-view.strong-view-id-1{font-size: 24px !important;  font-weight: normal !important;  line-height: normal !important;}
+	
+	.strong-view.wpmtst-default.controls-type-sides .wpmtst-testimonial-inner{padding-left: 16px;  padding-right: 16px;}
+	.hfe-nav-menu__submenu-arrow{ overflow:hidden }
+	
+}</style>
+<!-- end Simple Custom CSS and JS -->

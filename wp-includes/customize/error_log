@@ -1,0 +1,8 @@
+[11-Jan-2026 16:52:34 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Image_Control' not found in /home/l0vh45b8zok6/public_html/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/l0vh45b8zok6/public_html/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17
+[14-Mar-2026 14:04:18 UTC] PHP Fatal error:  Uncaught Error: Class 'WP_Customize_Image_Control' not found in /home/l0vh45b8zok6/public_html/wp-includes/customize/class-wp-customize-cropped-image-control.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/l0vh45b8zok6/public_html/wp-includes/customize/class-wp-customize-cropped-image-control.php on line 17

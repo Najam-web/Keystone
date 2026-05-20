@@ -1,0 +1,12 @@
+[09-Nov-2024 00:19:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php:5
+Stack trace:
+#0 {main}
+  thrown in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php on line 5
+[09-Nov-2024 00:19:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php:5
+Stack trace:
+#0 {main}
+  thrown in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php on line 5
+[10-Nov-2024 08:10:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php:5
+Stack trace:
+#0 {main}
+  thrown in /home4/vellamzs/public_html/keystone.work/wp-content/themes/ozark/404.php on line 5
